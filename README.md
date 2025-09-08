@@ -3,16 +3,6 @@
 This repository contains an Azure Data Factory (ADF) assignment showcasing an end-to-end data pipeline using the medallion architecture (Bronze → Silver → Gold).
 It demonstrates best practices for data ingestion, transformation, and enrichment.
 
-📂 Repository Structure
-
-ADF-Assignment/
-│
-├── document/ # Project documentation, diagrams, and design notes
-├── src_to_bronze/ # Ingestion layer (raw data landing in Bronze)
-├── silver_layer/ # Cleansed and transformed data (Silver)
-├── gold_layer/ # Curated, aggregated data for analytics (Gold)
-└── README.md # Project overview
-
 🚀 Project Overview
 
 Bronze Layer: Stores raw ingested data from source systems.
